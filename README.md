@@ -4,6 +4,8 @@
 
 위키독스 책 **「테슬라 리얼리티뷰 따라하기」**([https://wikidocs.net/book/22323](https://wikidocs.net/book/22323))의 예제 코드 저장소입니다.
 
+**책 구매:** [YES24](https://www.yes24.com/product/goods/202934572) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013897698) · [위키독스](https://wikidocs.net/book/22323)
+
 실제 차량이나 촬영 장비 없이, 공개 주행 데이터·CARLA·오픈소스 AI 모델만으로 차량 뒤 상공 가상 카메라 시점의 주행 영상을 만드는 세 가지 방법을 구현하고 비교합니다.
 
 | 경로 | 방법 | 책 |
